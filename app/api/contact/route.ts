@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
     // Send email via Resend
     const data = await resend.emails.send({
       from: "Contact Form <onboarding@resend.dev>",
-      to: process.env.CONTACT_EMAIL || "reservations@Jvmahala.com",
+      to: process.env.CONTACT_EMAIL || "jvmahal.apk@gmail.com",
       replyTo: email,
       subject: `New Contact Form Submission from ${name}`,
       html: `
@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
             </p>
           </div>
           <p style="color: #666; font-size: 12px;">
-            This email was sent from the Jv Mahal Heritage Palace contact form.
+            This email was sent from the JV Mahal A/C Hall contact form.
           </p>
         </div>
       `,

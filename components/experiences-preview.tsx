@@ -5,18 +5,18 @@ import { Button } from "@/components/ui/button"
 const experiences = [
   {
     title: "Classical Arts",
-    description: "Witness Bharatanatyam and Carnatic music performances",
-    image: "/placeholder.svg?height=400&width=500",
+    description: "Witness Bharatanatyam and Carnatic music performances in our heritage spaces",
+    image: "/jvmahal-arts.jpg",
   },
   {
     title: "Culinary Journey",
-    description: "Savor authentic Tamil Nadu cuisine prepared by master chefs",
-    image: "/placeholder.svg?height=400&width=500",
+    description: "Savor authentic Tamil Nadu cuisine from our fully-equipped modular kitchen",
+    image: "/jvmahal-culinary.jpg",
   },
   {
-    title: "Ayurvedic Wellness",
-    description: "Ancient healing therapies in our heritage spa",
-    image: "/placeholder.svg?height=400&width=500",
+    title: "Event Planning",
+    description: "Complete event management services with modern amenities and security",
+    image: "/jvmahal-banquet.jpg",
   },
 ]
 

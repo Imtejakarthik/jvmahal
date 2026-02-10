@@ -11,15 +11,15 @@ const geist = Geist({
 })
 
 export const metadata: Metadata = {
-  title: "Jv Mahal Heritage Palace - Luxury South Indian Hotel",
+  title: "JV Mahal A/C Hall - Premium Event Venue in Aruppukottai",
   description:
-    "Experience royal hospitality at Jv Mahal Heritage Palace, a luxury hotel rooted in South Indian tradition with palace architecture, authentic cuisine, and cultural experiences.",
+    "JV Mahal A/C Hall is a premier event venue in Aruppukottai, Tamil Nadu. Host your wedding, corporate event, or celebration with 500+ capacity, modular kitchen, and modern amenities.",
   keywords:
-    "luxury hotel India, heritage hotel, South Indian palace, Tamil Nadu hotel, royal hospitality, traditional hotel India",
+    "event venue Aruppukottai, wedding hall Tamil Nadu, banquet hall, corporate event venue, function hall, celebration venue",
   openGraph: {
-    title: "Jv Mahal Heritage Palace - Luxury South Indian Hotel",
+    title: "JV Mahal A/C Hall - Premium Event Venue",
     description:
-      "Experience royal hospitality in a 175-year-old palace with authentic South Indian architecture and cultural traditions.",
+      "Premier event venue in Aruppukottai with state-of-the-art facilities, modular kitchen, and capacity for 500+ guests.",
     type: "website",
   },
 }

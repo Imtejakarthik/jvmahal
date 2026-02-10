@@ -43,7 +43,7 @@ export function Navigation() {
           href="/"
           className="text-black font-semibold tracking-wide"
         >
-          Jv Mahal Heritage
+          JV Mahal A/C Hall
         </Link>
 
         {/* Desktop Links */}
@@ -71,7 +71,7 @@ export function Navigation() {
 
         {/* CTA */}
         <Link
-          href="/booking"
+          href="/contact"
           className="
             hidden lg:inline-flex
             items-center justify-center
@@ -83,7 +83,7 @@ export function Navigation() {
             transition
           "
         >
-          Book Now
+          Enquire Now
         </Link>
 
         {/* Mobile Toggle */}
@@ -111,11 +111,11 @@ export function Navigation() {
           ))}
 
           <Link
-            href="/booking"
+            href="/contact"
             onClick={() => setOpen(false)}
             className="mt-3 inline-flex justify-center px-6 py-2 text-sm font-semibold text-white rounded-full bg-orange-500"
           >
-            Book Now
+            Enquire Now
           </Link>
         </div>
       )}

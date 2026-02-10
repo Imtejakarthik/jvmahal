@@ -6,8 +6,8 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 export const metadata = {
-  title: "Contact Us - Jv Mahal Heritage Palace",
-  description: "Get in touch with us for reservations, inquiries, or special requests. We are here to assist you.",
+  title: "Contact Us - JV Mahal A/C Hall",
+  description: "Get in touch with JV Mahal A/C Hall in Aruppukottai for event bookings, inquiries, and special requests. Contact us via phone, email, or contact form.",
 }
 
 export default function ContactPage() {
@@ -21,8 +21,7 @@ export default function ContactPage() {
           <div>
             <h2 className="font-serif text-4xl text-maroon mb-6">Get In Touch</h2>
             <p className="text-lg leading-relaxed text-teak mb-8">
-              Whether you're planning your visit, have questions about our services, or need assistance with a special
-              request, our team is ready to help make your experience exceptional.
+              Planning an event at JV Mahal A/C Hall? Have questions about our facilities or services? Our dedicated team is ready to assist you with all your event requirements and make your celebration unforgettable.
             </p>
 
             <div className="space-y-6 mb-8">
@@ -30,8 +29,9 @@ export default function ContactPage() {
                 <Phone className="w-6 h-6 text-gold mt-1" />
                 <div>
                   <h3 className="font-serif text-xl text-maroon mb-1">Phone</h3>
-                  <p className="text-teak">+91 44 1234 5678</p>
-                  <p className="text-teak text-sm">Available 24/7</p>
+                  <p className="text-teak">9443433907</p>
+                  <p className="text-teak">8838040269</p>
+                  <p className="text-teak">9442323937</p>
                 </div>
               </div>
 
@@ -39,7 +39,7 @@ export default function ContactPage() {
                 <Mail className="w-6 h-6 text-gold mt-1" />
                 <div>
                   <h3 className="font-serif text-xl text-maroon mb-1">Email</h3>
-                  <p className="text-teak">reservations@jvmahalpalace.com</p>
+                  <p className="text-teak">jvmahal.apk@gmail.com</p>
                   <p className="text-teak text-sm">Response within 24 hours</p>
                 </div>
               </div>
@@ -48,15 +48,18 @@ export default function ContactPage() {
                 <MapPin className="w-6 h-6 text-gold mt-1" />
                 <div>
                   <h3 className="font-serif text-xl text-maroon mb-1">Address</h3>
-                  <p className="text-teak">123 Heritage Road, Mahabalipuram</p>
-                  <p className="text-teak">Tamil Nadu 603104, India</p>
+                  <p className="text-teak">Opposite Thirukumaran Nagar Bus Stop</p>
+                  <p className="text-teak">Madurai Road, Palayampatti</p>
+                  <p className="text-teak">Aruppukottai 626101, Tamil Nadu</p>
                 </div>
               </div>
             </div>
 
-            <Button className="bg-green-600 hover:bg-green-700 text-white gap-2">
-              <MessageCircle className="w-5 h-5" />
-              WhatsApp Enquiry
+            <Button asChild className="bg-green-600 hover:bg-green-700 text-white gap-2">
+              <a href="https://www.instagram.com/jvmahal.apk/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
+                <MessageCircle className="w-5 h-5" />
+                Follow on Instagram
+              </a>
             </Button>
           </div>
 

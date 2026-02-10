@@ -2,21 +2,21 @@ import { Star } from "lucide-react"
 
 const testimonials = [
   {
-    name: "Sarah Thompson",
-    location: "London, UK",
-    text: "An absolutely magical experience. The palace is breathtaking, and the staff made us feel like royalty. The cultural performances were the highlight of our trip.",
+    name: "Priya Sharma",
+    location: "Madurai, Tamil Nadu",
+    text: "JV Mahal A/C Hall was perfect for our daughter's wedding! The 500+ capacity hall was beautifully arranged, the food from their modular kitchen was excellent, and the staff was incredibly professional. Highly recommended!",
     rating: 5,
   },
   {
-    name: "Rajesh Kumar",
-    location: "Mumbai, India",
-    text: "Perfect blend of tradition and luxury. The architecture is stunning, the food is exquisite, and the attention to detail is impeccable. Highly recommended!",
+    name: "Venkat Reddy",
+    location: "Bangalore, Karnataka",
+    text: "Excellent venue for our corporate event. The facilities are top-notch with good sound system, proper air-conditioning, and ample parking. The team coordinated everything perfectly.",
     rating: 5,
   },
   {
-    name: "Emily Chen",
-    location: "Singapore",
-    text: "Our wedding at Jv Mahal was like a dream come true. The team executed everything flawlessly, and our guests are still talking about the experience months later.",
+    name: "Lakshmi Iyer",
+    location: "Chennai, Tamil Nadu",
+    text: "We hosted our family celebration at JV Mahal and it was unforgettable! The ambiance, location in Aruppukottai, and the helpful staff made everything smooth and enjoyable.",
     rating: 5,
   },
 ]
@@ -28,7 +28,7 @@ export function TestimonialsSection() {
         <div className="text-center mb-16">
           <h2 className="font-serif text-5xl mb-6">Guest Testimonials</h2>
           <p className="text-xl text-cream/90 max-w-2xl mx-auto leading-relaxed">
-            Hear from our guests about their royal experiences
+            Hear from our happy clients about their memorable events at JV Mahal A/C Hall
           </p>
         </div>
 
